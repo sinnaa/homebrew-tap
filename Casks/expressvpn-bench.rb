@@ -67,7 +67,7 @@ cask "expressvpn-bench" do
   homepage "https://github.com/sinnaa/expressvpn-bench"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "ExpressVPNBench.app"
 
